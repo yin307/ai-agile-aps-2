@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "defaultMode": "bypassPermissions",
+    "allow": [
+      "Edit(.claude/**)",
+      "Write(.claude/**)",
+      "Write(.claude/docs/tasks/*.md)",
+      "Write(.claude/docs/*.md)",
+      "Edit(.claude/docs/tasks/*.md)",
+      "Edit(.claude/docs/*.md)",
+      "Edit(CLAUDE*.md)",
+      "Write(CLAUDE*.md)",
+      "Bash(git *)",
+      "Bash(grep *)",
+      "Bash(find *)",
+      "Bash(ls *)",
+      "Bash(ls)",
+      "Bash(cat *)",
+      "Bash(echo *)",
+      "Bash(mkdir *)",
+      "Bash(wc *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(sort *)",
+      "Bash(pwd)",
+      "Bash(which *)"
+    ]
+  }
+}
